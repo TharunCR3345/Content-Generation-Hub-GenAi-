@@ -1,73 +1,114 @@
-# Welcome to your Lovable project
+# Content Generation Hub - GenAI
 
-## Project info
+An AI-powered content generation platform that enables cross-modal content creation including text-to-image, image-to-text, text-to-audio, speech-to-text, and slide generation capabilities.
 
-**URL**: https://lovable.dev/projects/7d9aacaf-6a6b-495a-b45e-b6625ee47feb
+## 🚀 Features
 
-## How can I edit this code?
+- **Text-to-Image Generation**: Create images from text descriptions using advanced AI
+- **Image-to-Text Analysis**: Extract detailed explanations from uploaded images
+- **Text-to-Audio Synthesis**: Convert text to natural speech using browser TTS
+- **Speech-to-Text Transcription**: Transcribe audio files to text
+- **Slide Generation**: Create presentation slides from text content
+- **Modern UI**: Built with React, TypeScript, and Tailwind CSS
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
 
-There are several ways of editing your application.
+## 🛠️ Tech Stack
 
-**Use Lovable**
+- **Frontend**: React 18, TypeScript, Vite
+- **UI Framework**: Shadcn/ui, Tailwind CSS, Radix UI
+- **Backend**: Supabase Edge Functions (Deno)
+- **State Management**: TanStack Query
+- **Styling**: Tailwind CSS with custom animations
+- **Icons**: Lucide React
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/7d9aacaf-6a6b-495a-b45e-b6625ee47feb) and start prompting.
+## 📦 Installation
 
-Changes made via Lovable will be committed automatically to this repo.
+1. **Clone the repository:**
+```bash
+git clone https://github.com/TharunCR3345/Content-Generation-Hub-GenAi-.git
+cd Content-Generation-Hub-GenAi-
+```
 
-**Use your preferred IDE**
+2. **Install dependencies:**
+```bash
+npm install
+```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+3. **Set up environment variables:**
+```bash
+cp env.txt .env
+# Edit .env with your Supabase and API keys
+```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+4. **Start the development server:**
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at `http://localhost:8081`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🔧 Configuration
 
-**Use GitHub Codespaces**
+### Environment Variables
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Create a `.env` file in the root directory with the following variables:
 
-## What technologies are used for this project?
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+LOVABLE_API_KEY=your_ai_api_key
+```
 
-This project is built with:
+### Supabase Setup
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+1. Create a new Supabase project
+2. Copy the project URL and anon key to your `.env` file
+3. Deploy the Edge Functions from the `supabase/functions` directory
+4. Run the migrations in `supabase/migrations`
 
-## How can I deploy this project?
+## 🚀 Deployment
 
-Simply open [Lovable](https://lovable.dev/projects/7d9aacaf-6a6b-495a-b45e-b6625ee47feb) and click on Share -> Publish.
+### Build for Production
 
-## Can I connect a custom domain to my Lovable project?
+```bash
+npm run build
+npm run preview
+```
 
-Yes, you can!
+### Deploy to Vercel/Netlify
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+1. Connect your GitHub repository
+2. Set the build command to `npm run build`
+3. Set the output directory to `dist`
+4. Add your environment variables in the deployment settings
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## 📱 Usage
+
+1. **Navigate to the homepage** to see available AI tools
+2. **Text Generation**: Use the Text Generator page for image and slide creation
+3. **Audio Generation**: Use the Audio Generator page for speech synthesis and transcription
+4. **Upload files** for image analysis or audio transcription
+5. **Download results** - generated images, audio files, and slides
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 👨‍💻 Developer
+
+**Developed by Tharun C R**
+
+- GitHub: [@TharunCR3345](https://github.com/TharunCR3345)
+- LinkedIn: [Tharun C R](https://linkedin.com/in/tharun-c-r)
+
+---
+
+*Built with ❤️ using modern web technologies*
